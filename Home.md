@@ -13,23 +13,23 @@ Professor: Edinilson da Silva Vida
 
 ## SUMÁRIO
 
-- 1.0 INTRODUÇÃO 3
-- 1.1 MOTIVAÇÃO 3
-- 1.2 BUSINESS MODEL CANVAS 3
-- 1.3 VISÃO GERAL DA SOLUÇÃO 4
-- 1.4 DESCRIÇÃO DOS USUÁRIOS 4
-- 2.0 DETALHAMENTO DO PROCESSO DE DESENVOLVIMENTO DE SOFTWARE 5
-- 3.0 ESTRUTURA ANALÍTICA DO PROJETO 5
-- 4.0 CRONOGRAMA INICIAL 5
-- 5.0 DETALHAMENTO DA PERSISTÊNCIA DE DADOS 6
-- 5.1 PROJETO CONCEITUAL 6
-- 6.0 REFERÊNCIAS 6
+- 1.0 INTRODUÇÃO
+- 1.1 MOTIVAÇÃO
+- 1.2 BUSINESS MODEL CANVAS
+- 1.3 VISÃO GERAL DA SOLUÇÃO
+- 1.4 DESCRIÇÃO DOS USUÁRIOS
+- 2.0 DETALHAMENTO DO PROCESSO DE DESENVOLVIMENTO DE SOFTWARE
+- 3.0 ESTRUTURA ANALÍTICA DO PROJETO
+- 4.0 CRONOGRAMA INICIAL
+- 5.0 DETALHAMENTO DA PERSISTÊNCIA DE DADOS
+- 5.1 PROJETO CONCEITUAL
+- 6.0 REFERÊNCIAS
 
 ## 1. INTRODUÇÃO
 
 Esta seção tem por objetivo documentar o projeto referente ao Projeto de Conclusão do Curso de Análise e Desenvolvimento de Sistemas da Faculdade Cesusc. Nas próximas seções, serão apresentados os principais problemas que motivaram a realização deste projeto, a ferramenta de planejamento estratégico (Business Model Canvas), a visão geral da solução, e a descrição dos principais usuários da ferramenta.
 
-- ### 1.1 MOTIVAÇÃO
+### 1.1 MOTIVAÇÃO
 
   Esta seção descreve a situação atual do negócio a ser explorado pelo projeto e o impacto que a nova solução irá prover.
   O Brasil tem anualmente cerca de 66mil casos de estupro, cerca de 180 por dia. Nesse cenário, empoderar Mulheres (Cis e Trans) e travestis na busca por ajuda em casos tentativa de abuso é a motivação do ELAS. O foco é reduzir a quantidade de vítimas desses crimes oferecendo uma plataforma para rápida comunicação com as autoridades competentes. O maior objetivo do ELAS é ajudar pessoas, oferecendo uma solução tecnológica para transmudar um problema antigo.
@@ -40,19 +40,19 @@ Esta seção tem por objetivo documentar o projeto referente ao Projeto de Concl
 | O impacto disto é... | Números elevados de abuso sexual que gera problemas psicológicos, sociais e econômicos para as vítimas e sociedade de forma geral. Além da incapacidade das forças policiais de prestar suporte mais imediato a esses problemas gera desconfiança social no trabalho da polícia e sentimento de insegurança e impunidade na população.                                         |
 | A solução seria...   | Criar um aplicativo capaz de, mediante um cadastro prévio do usuário, oferecer um canal de comunicação específico com a polícia para casos de abuso, alertando a polícia através de um único clique em casos de tentativas de abuso. Maximizando as chances de o crime ser evitado e/ou o culpado seja punido.                                                                 |
 
-- ### 1.2 BUSINESS MODEL CANVAS
+### 1.2 BUSINESS MODEL CANVAS
 
   Esta seção apresenta o Business Model Canvas, mais conhecido como Canvas, uma ferramenta de planejamento estratégico formatada em nove blocos, que permite desenvolver, discutir e visualizar o modelo de negócio relacionado ao projeto proposto. Neste sentido, são apresentadas algumas sugestões de operação e geração de valor do negócio ao mercado, e de mapeamento de possíveis fluxos e processos.
 
 ![](https://github.com/LucasAguiarr/elas-expo/blob/main/src/assets/images/Canvas.jpeg)
 
-- ### 1.3 VISÃO GERAL DA SOLUÇÃO
+### 1.3 VISÃO GERAL DA SOLUÇÃO
 
   **Esta seção apresenta de maneira detalhada as principais ideias do projeto a ser desenvolvido, destacando as principais funcionalidades que caracterizam o sistema.
   Sumário Executivo:**
   A proposta é desenvolver um Aplicativo de alerta de abuso sexual com geolocalização para notificar imediatamente a polícia de ataques. A função primária dele será cadastrar os usuários vítimas em um banco de dados, onde o cadastro será compartilhado com a Polícia no momento que o botão “PERIGO” for pressionado no aplicativo. A informação enviada deverá conter a localização da vítima, e todos os seus dados cadastrais preenchidos previamente para facilitar o trabalho da Polícia.
 
-- ### 1.4 DESCRIÇÃO DOS USUÁRIOS
+### 1.4 DESCRIÇÃO DOS USUÁRIOS
 
   **Esta seção descreve os futuros usuários da aplicação e os principais problemas que limitam sua produtividade.**
   Administradores e desenvolvedores do aplicativo: Legalidade do projeto e sua aplicação prática; conhecimento das técnicas e ferramentas necessárias para desenvolvimento do projeto; parceria com o Estado e Polícia para teste e implementação do sistema.
