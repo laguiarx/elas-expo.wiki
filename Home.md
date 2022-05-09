@@ -63,37 +63,36 @@ Esta seção tem por objetivo documentar o projeto referente ao Projeto de Concl
 ## 2. DETALHAMENTO DO PROCESSO DE DESENVOLVIMENTO DE SOFTWARE
   **Esta seção descreve as diversas fases, tarefas e atividades que compreendem o desenvolvimento do produto de software. Um processo é um conjunto estruturado de atividades necessárias para desenvolver um sistema de software.**
 
-Especificação de Requisitos de Software
-Processo de desenvolvimento de Software: Scrum
-Concepção inicial da ideia no Modelo Canvas
+### 2.1 Especificação de Requisitos de Software
+a. Processo de desenvolvimento de Software: Scrum
+b. Concepção inicial da ideia no Modelo Canvas
+### 2.2 Projeto
+a. Desenvolvimento do Termo de Abertura do Projeto
+b. EAP
+c. Projeto conceitual, MER
+d. Definição dos Frameworks: Mobile: React Native + JavaScript e Firebase, Web: Html+CSS, JavaScript e Firebase
+e. Identidade Visual: Definição da UI e padrões desejados para UX
+f. Criação dos Wireframes, planta baixa e protótipo final.
+### 2.3 Codificação das aplicações
+a. Codificação do ambiente Mobile
+b. Codificação do ambiente WEB
+### 2.4 Lançamento da versão Alfa
+### 2.5 Testagem
+### 2.6 Lançamento da Versão Beta
+### 2.7 Coleta de feedback e refinamento do protótipo
+### 2.8 Lançamento da versão Final (1.0)
+### 2.9 Implantação:
+a. Manuais do sistema
+b. Importação dos dados
+c. Treinamento dos usuários
 
-Projeto
-Desenvolvimento do Termo de Abertura do Projeto
-EAP
-Projeto conceitual, MER
-Definição dos Frameworks: Mobile: React Native + JavaScript e Firebase, Web: Html+CSS, JavaScript e Firebase
-Identidade Visual: Definição da UI e padrões desejados para UX
-Criação dos Wireframes, planta baixa e protótipo final.
-Codificação das aplicações
-Codificação do ambiente Mobile
-Codificação do ambiente WEB
-Lançamento da versão Alfa
-Testagem
-Lançamento da Versão Beta
-Coleta de feedback e refinamento do protótipo
-Lançamento da versão Final (1.0)
-Implantação:
-Manuais do sistema
-Importação dos dados
-Treinamento dos usuários
-
-- ### 3.0 ESTRUTURA ANALÍTICA DO PROJETO
+## 3. ESTRUTURA ANALÍTICA DO PROJETO
 
   **Esta seção descreve a EAP (Estrutura Analítica do Projeto), uma subdivisão hierárquica do trabalho do projeto em partes menores, mais facilmente gerenciáveis. Nela, está organizado o que deve ser feito para produzir as entregas do projeto.**
 
 ![](https://github.com/LucasAguiarr/elas-expo/blob/main/src/assets/images/erp.png)
 
-- ### 4.0 CRONOGRAMA INICIAL
+## 4. CRONOGRAMA INICIAL
 
   **Esta seção apresenta um cronograma inicial para o projeto, destacando quais serão os principais marcos do projeto, o que conterão e quando eles ocorrerão.**
 
