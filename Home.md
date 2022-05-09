@@ -30,6 +30,8 @@ Esta seção tem por objetivo documentar o projeto referente ao Projeto de Concl
 
   Esta seção apresenta o Business Model Canvas, mais conhecido como Canvas, uma ferramenta de planejamento estratégico formatada em nove blocos, que permite desenvolver, discutir e visualizar o modelo de negócio relacionado ao projeto proposto. Neste sentido, são apresentadas algumas sugestões de operação e geração de valor do negócio ao mercado, e de mapeamento de possíveis fluxos e processos.
 
+https://www.figma.com/file/2u8viKkqxSZaaJTj0XdkxG/Apresenta%C3%A7%C3%A3o-PMI---Jiic
+
 ![](https://github.com/LucasAguiarr/elas-expo/blob/main/src/assets/images/Canvas.jpeg)
 
 ### 1.3 Visão Geral da Solução
