@@ -13,17 +13,26 @@ Professor: Edinilson da Silva Vida
 
 ## SUMÁRIO
 
-- 1.0 INTRODUÇÃO
+- **1. INTRODUÇÃO**
 - 1.1 MOTIVAÇÃO
 - 1.2 BUSINESS MODEL CANVAS
 - 1.3 VISÃO GERAL DA SOLUÇÃO
 - 1.4 DESCRIÇÃO DOS USUÁRIOS
-- 2.0 DETALHAMENTO DO PROCESSO DE DESENVOLVIMENTO DE SOFTWARE
-- 3.0 ESTRUTURA ANALÍTICA DO PROJETO
-- 4.0 CRONOGRAMA INICIAL
-- 5.0 DETALHAMENTO DA PERSISTÊNCIA DE DADOS
+- **2. DETALHAMENTO DO PROCESSO DE DESENVOLVIMENTO DE SOFTWARE**
+- **3. ESTRUTURA ANALÍTICA DO PROJETO**
+- **4. CRONOGRAMA INICIAL**
+- **5. DETALHAMENTO DA PERSISTÊNCIA DE DADOS**
 - 5.1 PROJETO CONCEITUAL
-- 6.0 REFERÊNCIAS
+- **6. ESPECIFICAÇÃO DE REQUISITOS**
+- 6.1 ATORES
+- 6.2 REQUISITOS FUNCIONAIS
+- 6.3 REQUISITOS NÃO FUNCIONAIS
+- 6.4 REGRAS DE NEGÓCIO
+- 6.5 MENSAGENS DO SISTEMA
+- 6.6 REQUISITOS ADIADOS
+- **7. DIAGRAMA DE CASO DE USO**
+- **8. DIAGRAMA DE CLASSE**
+- **REFERÊNCIAS**
 
 ## 1. INTRODUÇÃO
 
@@ -64,27 +73,27 @@ Esta seção tem por objetivo documentar o projeto referente ao Projeto de Concl
   **Esta seção descreve as diversas fases, tarefas e atividades que compreendem o desenvolvimento do produto de software. Um processo é um conjunto estruturado de atividades necessárias para desenvolver um sistema de software.**
 
 ### 2.1 Especificação de Requisitos de Software
-a. Processo de desenvolvimento de Software: Scrum
-b. Concepção inicial da ideia no Modelo Canvas
+- Processo de desenvolvimento de Software: Scrum
+- Concepção inicial da ideia no Modelo Canvas
 ### 2.2 Projeto
-a. Desenvolvimento do Termo de Abertura do Projeto
-b. EAP
-c. Projeto conceitual, MER
-d. Definição dos Frameworks: Mobile: React Native + JavaScript e Firebase, Web: Html+CSS, JavaScript e Firebase
-e. Identidade Visual: Definição da UI e padrões desejados para UX
-f. Criação dos Wireframes, planta baixa e protótipo final.
+- Desenvolvimento do Termo de Abertura do Projeto
+- EAP
+- Projeto conceitual, MER
+- Definição dos Frameworks: Mobile: React Native + JavaScript e Firebase, Web: Html+CSS, JavaScript e Firebase
+- Identidade Visual: Definição da UI e padrões desejados para UX
+- Criação dos Wireframes, planta baixa e protótipo final.
 ### 2.3 Codificação das aplicações
-a. Codificação do ambiente Mobile
-b. Codificação do ambiente WEB
+- Codificação do ambiente Mobile
+- Codificação do ambiente WEB
 ### 2.4 Lançamento da versão Alfa
 ### 2.5 Testagem
 ### 2.6 Lançamento da Versão Beta
 ### 2.7 Coleta de feedback e refinamento do protótipo
 ### 2.8 Lançamento da versão Final (1.0)
 ### 2.9 Implantação:
-a. Manuais do sistema
-b. Importação dos dados
-c. Treinamento dos usuários
+- Manuais do sistema
+- Importação dos dados
+- Treinamento dos usuários
 
 ## 3. ESTRUTURA ANALÍTICA DO PROJETO
 
@@ -114,22 +123,22 @@ c. Treinamento dos usuários
   | 1.4           | Lançamento do APP              | lançamento da versão 1.0 (final)                                                                                       | 30/09/2022              | 30/09/2022               |
   |               | Implantação                    | Instalação e treinamento dos compradores da API                                                                        | 25/10/2022              | ...                      |
 
-- ### 5.0 DETALHAMENTO DA PERSISTÊNCIA DE DADOS
+## 5. DETALHAMENTO DA PERSISTÊNCIA DE DADOS
 
   **Esta seção apresenta os componentes responsáveis por armazenar informações relevantes do sistema de maneira persistente**, ou seja, de maneira que os dados não se percam ao final da execução do software, e possam ser resgatados quando necessário. Nesta etapa, são descritas quais informações devem ser armazenadas, a estrutura destas informações e a maneira de armazenamento.
 
-- ### 5.1 PROJETO CONCEITUAL
+### 5.1 PROJETO CONCEITUAL
 
 ![](https://github.com/LucasAguiarr/elas-expo/blob/main/src/assets/images/projeto_conceitual.png)
 
-- ### 6.0 DETALHAMENTO DA PERSISTÊNCIA DE DADOS
+## 6. ESPECIFICAÇÃO DE REQUISITOS
   **Esta seção descreve, de forma organizada os itens que caracterizam a finalidade de uso do sistema como**, por exemplo, os atores, os requisitos funcionais (RFs), os requisitos não funcionais (RNFs), as regras de negócio (RNs), as mensagens do sistema (MSGs), os requisitos adiados e o diagrama de casos de uso. O objetivo do documento é fornecer aos desenvolvedores as informações necessárias para o projeto e implementação, assim como para a realização dos testes e homologação da aplicação.
   A prioridade de cada RF e RNF pode ser classificada como “essencial”, “importante” e “desejável”, de acordo com a descrição abaixo:
   Essencial: Um RF ou RNF essencial, se não for atendido, impede que a aplicação entre em funcionamento. RFs ou RNFs essenciais são imprescindíveis, isto é, têm de ser implementados impreterivelmente.
   Importante: Se um RF ou RNF importante não for atendido, a aplicação pode até entrar em funcionamento, mas de forma não satisfatória. RFs ou RNFs importantes deveriam ser implementados, mas, se não forem, não impedirão a implantação e utilização da aplicação.
   Desejável: Um RF ou RNF desejável, por fim, é aquele cuja ausência de implementação não compromete a operacionalização da aplicação, isto é, a aplicação pode funcionar de forma satisfatória mesmo sem sua implementação. Esses RFs ou RNFs podem ser deixados para versões posteriores da solução, caso não haja tempo hábil para implementá-los na versão que está sendo especificada.
 
-### Atores
+### 6.1 ATORES
 
 **Esta seção apresenta cada ator que desempenha um papel particular de usuário da aplicação.**
 
@@ -138,7 +147,7 @@ c. Treinamento dos usuários
 | Vítima  | Pessoas, em especial mulheres (cis e trans) e travestis, que sofrem, já sofreram ou tenham medo de sofrer abusos sexuais. Buscam, através do aplicativo forma de se sentir um pouco mais seguras, pois possuem um canal de comunicação fácil e rápido com a polícia. |
 | Polícia | Entidade de segurança pública com acesso direto às chamas de solicitação de socorro, identificação das vítimas e sua localização para que seja possível prestar socorro mais rapidamente.                                                                            |
 
-### Requisitos Funcionais
+### 6.2 REQUISITOS FUNCIONAIS
 
 **Esta seção apresenta as necessidades, características ou funcionalidades esperadas nos processos que são atendidos pelo software proposto.**
 
@@ -177,7 +186,7 @@ c. Treinamento dos usuários
 | Prioridade:                                                                           |         | Essencial |     | Importante |     | Desejável |
 | Ator(es):                                                                             | Polícia |           |     |            |     |           |
 
-## Requisitos Não Funcionais
+### 6.3 REQUISITOS NÃO FUNCIONAIS
 
 **Nesta seção, estão especificados os requisitos não funcionais ou atributos de qualidade que não estão diretamente relacionados à funcionalidade de um sistema.**
 
@@ -206,7 +215,7 @@ c. Treinamento dos usuários
 | Prioridade:                             |                                                                                       | Essencial |     | Importante |     | Desejável |
 | Casos de uso associados:                | RF08 - O sistema deve permitir que a polícia acesso os dados de cadastro das vítimas; |           |     |            |     |           |
 
-## Regras de Negócio
+### 6.4 REGRAS DE NEGÓCIO
 
 **Esta seção apresenta as regras de negócio, que são declarações que definem ou restringem algum aspecto do negócio e que podem ser implementadas por um sistema computacional.**
 
@@ -235,7 +244,7 @@ c. Treinamento dos usuários
 | Prioridade:                                                                              |                                                                                       | Essencial |     | Importante |     | Desejável |
 | Casos de uso associados:                                                                 | [RF08] O sistema deve permitir que a polícia acesso os dados de cadastro das vítimas; |           |     |            |     |           |
 
-## Mensagens do Sistema
+### 6.5 MENSSAGEM DO SISTEMA
 
 **Esta seção apresenta as mensagens do sistema que definem os diálogos utilizados na interface com o usuário e que podem estar associados a uma ou mais regras de negócio ou casos de uso.**
 
@@ -246,24 +255,24 @@ c. Treinamento dos usuários
 | [MSG03]  | Senha deve possuir 8 dígitos.                                                   | Alerta      |
 | [MSG04]  | Foi encaminhado o e-mail de confirmação para seu o endereço de e-mail informado | Informação  |
 
-## requisitos adiados
+### 6.5 REQUISITOS ADIADOS
 
 **Essa seção descreve as necessidades que, a princípio, seriam da competência da aplicação, mas que não serão implementadas, registrando-se o motivo pela qual elas não serão contempladas.**
 
 A proposta do projeto é criar, além do aplicativo um site e um blog que busca, entre outras funcionalidades, orientar as pessoas sobre assédio sexual. O blog trará relatos de vítimas, matérias de psicólogos sobre o assunto e outras notícias com objetivo de informar e encorajar vítimas de violência sexual. Por se tratar de um projeto extenso, inicialmente será desenvolvido apenas o aplicativo já que é o foco principal do projeto, além do fato de que este poderá salvar vidas.
 Outra funcionalidade que será postergada devido ao tempo e prioridade é o “Period (controle de ciclo menstrual)”. Essa função foi pensada com objetivo de mascarar a real função do aplicativo, pois muitas mulheres são vítimas dos próprios parceiros e não se sentem seguras em pedir ajuda. Dessa forma as mulheres podem ter um aplicativo e sentir-se protegida em tê-lo no celular.
 
-### diagramas de Casos de Uso
+## 7. DIAGRAMA DE CASO DE USO
 
 **Essa seção apresenta todos os requisitos funcionais da aplicação, especificados como casos de uso.**
 
 ![](https://github.com/LucasAguiarr/elas-expo/blob/main/src/assets/images/diagrama_uso.png)
 
-### diagramas de CLASSE
+## 8. DIAGRAMA DE CLASSE
 
 Essa seção apresenta o diagrama de classes relacionado ao cenário da aplicação, descrevendo a estrutura estática do sistema.
 
-### REFERÊNCIAS
+## REFERÊNCIAS
 
 _Material de apoio das aulas_
 
