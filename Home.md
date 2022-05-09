@@ -2,16 +2,16 @@
 
 ## Projeto: ELAS
 
-### Equipe:
+**Equipe**:
 
 Lucas Aguiar, Lucas Borges, Matheus Taurino e Patrícia Rodrigues
 
-### Disciplina: Análise de Sistemas II
+**Disciplina: Análise de Sistemas II**
 
 Professor: Edinilson da Silva Vida
 2022 – Faculdade Cesusc
 
-## SUMÁRIO
+**SUMÁRIO**
 
 - **1. INTRODUÇÃO**
 - 1.1 MOTIVAÇÃO
@@ -49,19 +49,19 @@ Esta seção tem por objetivo documentar o projeto referente ao Projeto de Concl
 | O impacto disto é... | Números elevados de abuso sexual que gera problemas psicológicos, sociais e econômicos para as vítimas e sociedade de forma geral. Além da incapacidade das forças policiais de prestar suporte mais imediato a esses problemas gera desconfiança social no trabalho da polícia e sentimento de insegurança e impunidade na população.                                         |
 | A solução seria...   | Criar um aplicativo capaz de, mediante um cadastro prévio do usuário, oferecer um canal de comunicação específico com a polícia para casos de abuso, alertando a polícia através de um único clique em casos de tentativas de abuso. Maximizando as chances de o crime ser evitado e/ou o culpado seja punido.                                                                 |
 
-### 1.2 BUSINESS MODEL CANVAS
+### 1.2 Business Model Canvas
 
   Esta seção apresenta o Business Model Canvas, mais conhecido como Canvas, uma ferramenta de planejamento estratégico formatada em nove blocos, que permite desenvolver, discutir e visualizar o modelo de negócio relacionado ao projeto proposto. Neste sentido, são apresentadas algumas sugestões de operação e geração de valor do negócio ao mercado, e de mapeamento de possíveis fluxos e processos.
 
 ![](https://github.com/LucasAguiarr/elas-expo/blob/main/src/assets/images/Canvas.jpeg)
 
-### 1.3 VISÃO GERAL DA SOLUÇÃO
+### 1.3 Visão Geral da Solução
 
   **Esta seção apresenta de maneira detalhada as principais ideias do projeto a ser desenvolvido, destacando as principais funcionalidades que caracterizam o sistema.
   Sumário Executivo:**
   A proposta é desenvolver um Aplicativo de alerta de abuso sexual com geolocalização para notificar imediatamente a polícia de ataques. A função primária dele será cadastrar os usuários vítimas em um banco de dados, onde o cadastro será compartilhado com a Polícia no momento que o botão “PERIGO” for pressionado no aplicativo. A informação enviada deverá conter a localização da vítima, e todos os seus dados cadastrais preenchidos previamente para facilitar o trabalho da Polícia.
 
-### 1.4 DESCRIÇÃO DOS USUÁRIOS
+### 1.4 Descrição dos Usuários
 
   **Esta seção descreve os futuros usuários da aplicação e os principais problemas que limitam sua produtividade.**
   Administradores e desenvolvedores do aplicativo: Legalidade do projeto e sua aplicação prática; conhecimento das técnicas e ferramentas necessárias para desenvolvimento do projeto; parceria com o Estado e Polícia para teste e implementação do sistema.
