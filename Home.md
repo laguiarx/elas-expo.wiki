@@ -11,34 +11,11 @@ Lucas Aguiar, Lucas Borges, Matheus Taurino e Patrícia Rodrigues
 Professor: Edinilson da Silva Vida
 2022 – Faculdade Cesusc
 
-**SUMÁRIO**
-
-- **1. INTRODUÇÃO**
-- 1.1 MOTIVAÇÃO
-- 1.2 BUSINESS MODEL CANVAS
-- 1.3 VISÃO GERAL DA SOLUÇÃO
-- 1.4 DESCRIÇÃO DOS USUÁRIOS
-- **2. DETALHAMENTO DO PROCESSO DE DESENVOLVIMENTO DE SOFTWARE**
-- **3. ESTRUTURA ANALÍTICA DO PROJETO**
-- **4. CRONOGRAMA INICIAL**
-- **5. DETALHAMENTO DA PERSISTÊNCIA DE DADOS**
-- 5.1 PROJETO CONCEITUAL
-- **6. ESPECIFICAÇÃO DE REQUISITOS**
-- 6.1 ATORES
-- 6.2 REQUISITOS FUNCIONAIS
-- 6.3 REQUISITOS NÃO FUNCIONAIS
-- 6.4 REGRAS DE NEGÓCIO
-- 6.5 MENSAGENS DO SISTEMA
-- 6.6 REQUISITOS ADIADOS
-- **7. DIAGRAMA DE CASO DE USO**
-- **8. DIAGRAMA DE CLASSE**
-- **REFERÊNCIAS**
-
 ## 1. INTRODUÇÃO
 
 Esta seção tem por objetivo documentar o projeto referente ao Projeto de Conclusão do Curso de Análise e Desenvolvimento de Sistemas da Faculdade Cesusc. Nas próximas seções, serão apresentados os principais problemas que motivaram a realização deste projeto, a ferramenta de planejamento estratégico (Business Model Canvas), a visão geral da solução, e a descrição dos principais usuários da ferramenta.
 
-### 1.1 MOTIVAÇÃO
+### 1.1 Motivação
 
   Esta seção descreve a situação atual do negócio a ser explorado pelo projeto e o impacto que a nova solução irá prover.
   O Brasil tem anualmente cerca de 66mil casos de estupro, cerca de 180 por dia. Nesse cenário, empoderar Mulheres (Cis e Trans) e travestis na busca por ajuda em casos tentativa de abuso é a motivação do ELAS. O foco é reduzir a quantidade de vítimas desses crimes oferecendo uma plataforma para rápida comunicação com as autoridades competentes. O maior objetivo do ELAS é ajudar pessoas, oferecendo uma solução tecnológica para transmudar um problema antigo.
