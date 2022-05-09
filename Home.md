@@ -44,7 +44,7 @@ Esta seção tem por objetivo documentar o projeto referente ao Projeto de Concl
 
   Esta seção apresenta o Business Model Canvas, mais conhecido como Canvas, uma ferramenta de planejamento estratégico formatada em nove blocos, que permite desenvolver, discutir e visualizar o modelo de negócio relacionado ao projeto proposto. Neste sentido, são apresentadas algumas sugestões de operação e geração de valor do negócio ao mercado, e de mapeamento de possíveis fluxos e processos.
 
-![](https://github.com/LucasAguiarr/elas-expo/blob/main/src/assets/images/canvas.jpeg)
+![](https://github.com/LucasAguiarr/elas-expo/blob/main/src/assets/images/Canvas.jpeg)
 
 - ### 1.3 VISÃO GERAL DA SOLUÇÃO
 
@@ -257,6 +257,8 @@ Outra funcionalidade que será postergada devido ao tempo e prioridade é o “P
 ### diagramas de Casos de Uso
 
 **Essa seção apresenta todos os requisitos funcionais da aplicação, especificados como casos de uso.**
+
+![](https://github.com/LucasAguiarr/elas-expo/blob/main/src/assets/images/diagrama_uso.png)
 
 ### diagramas de CLASSE
 
