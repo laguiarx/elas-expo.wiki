@@ -249,6 +249,8 @@ Outra funcionalidade que será postergada devido ao tempo e prioridade é o “P
 
 Essa seção apresenta o diagrama de classes relacionado ao cenário da aplicação, descrevendo a estrutura estática do sistema.
 
+![](https://github.com/LucasAguiarr/elas-expo/blob/main/src/assets/images/diagrama_classe.png)
+
 ## REFERÊNCIAS
 
 _Material de apoio das aulas_
