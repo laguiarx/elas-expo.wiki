@@ -44,7 +44,7 @@ Esta seção tem por objetivo documentar o projeto referente ao Projeto de Concl
 
   Esta seção apresenta o Business Model Canvas, mais conhecido como Canvas, uma ferramenta de planejamento estratégico formatada em nove blocos, que permite desenvolver, discutir e visualizar o modelo de negócio relacionado ao projeto proposto. Neste sentido, são apresentadas algumas sugestões de operação e geração de valor do negócio ao mercado, e de mapeamento de possíveis fluxos e processos.
 
-  <img src="src/assets/images/canvas.jpeg" width="100%" />
+![](https://github.com/LucasAguiarr/elas-expo/blob/main/src/assets/images/canvas.jpeg)
 
 - ### 1.3 VISÃO GERAL DA SOLUÇÃO
 
@@ -91,7 +91,7 @@ Treinamento dos usuários
 
   **Esta seção descreve a EAP (Estrutura Analítica do Projeto), uma subdivisão hierárquica do trabalho do projeto em partes menores, mais facilmente gerenciáveis. Nela, está organizado o que deve ser feito para produzir as entregas do projeto.**
 
-    <img src="src/assets/images/erp.png" width="100%" />
+![](https://github.com/LucasAguiarr/elas-expo/blob/main/src/assets/images/erp.png)
 
 - ### 4.0 CRONOGRAMA INICIAL
 
@@ -121,7 +121,7 @@ Treinamento dos usuários
 
 - ### 5.1 PROJETO CONCEITUAL
 
- <img src="src/assets/images/projeto_conceitual.png" width="100%" />
+![](https://github.com/LucasAguiarr/elas-expo/blob/main/src/assets/images/projeto_conceitual.png)
 
 - ### 6.0 DETALHAMENTO DA PERSISTÊNCIA DE DADOS
   **Esta seção descreve, de forma organizada os itens que caracterizam a finalidade de uso do sistema como**, por exemplo, os atores, os requisitos funcionais (RFs), os requisitos não funcionais (RNFs), as regras de negócio (RNs), as mensagens do sistema (MSGs), os requisitos adiados e o diagrama de casos de uso. O objetivo do documento é fornecer aos desenvolvedores as informações necessárias para o projeto e implementação, assim como para a realização dos testes e homologação da aplicação.
