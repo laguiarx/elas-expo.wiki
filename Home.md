@@ -25,11 +25,11 @@ Professor: Edinilson da Silva Vida
 - 5.1 PROJETO CONCEITUAL 6
 - 6.0 REFERÊNCIAS 6
 
-## INTRODUÇÃO
+## 1. INTRODUÇÃO
 
 Esta seção tem por objetivo documentar o projeto referente ao Projeto de Conclusão do Curso de Análise e Desenvolvimento de Sistemas da Faculdade Cesusc. Nas próximas seções, serão apresentados os principais problemas que motivaram a realização deste projeto, a ferramenta de planejamento estratégico (Business Model Canvas), a visão geral da solução, e a descrição dos principais usuários da ferramenta.
 
-- ### 1.2 MOTIVAÇÃO
+- ### 1.1 MOTIVAÇÃO
 
   Esta seção descreve a situação atual do negócio a ser explorado pelo projeto e o impacto que a nova solução irá prover.
   O Brasil tem anualmente cerca de 66mil casos de estupro, cerca de 180 por dia. Nesse cenário, empoderar Mulheres (Cis e Trans) e travestis na busca por ajuda em casos tentativa de abuso é a motivação do ELAS. O foco é reduzir a quantidade de vítimas desses crimes oferecendo uma plataforma para rápida comunicação com as autoridades competentes. O maior objetivo do ELAS é ajudar pessoas, oferecendo uma solução tecnológica para transmudar um problema antigo.
@@ -60,7 +60,7 @@ Esta seção tem por objetivo documentar o projeto referente ao Projeto de Concl
   Polícia: Atender a quantidade de solicitações geradas pelo aplicativo; identificar as solicitações indevidas; ter efetivo para processar as solicitações e despachar viaturas.
   Estado: Fazer a compra da licença e dos serviços de manutenção do aplicativo; viabilizar legalmente a utilização do Aplicativo.
 
-- ### 2.0 DETALHAMENTO DO PROCESSO DE DESENVOLVIMENTO DE SOFTWARE
+## 2. DETALHAMENTO DO PROCESSO DE DESENVOLVIMENTO DE SOFTWARE
   **Esta seção descreve as diversas fases, tarefas e atividades que compreendem o desenvolvimento do produto de software. Um processo é um conjunto estruturado de atividades necessárias para desenvolver um sistema de software.**
 
 Especificação de Requisitos de Software
