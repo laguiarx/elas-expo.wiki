@@ -247,7 +247,7 @@ Outra funcionalidade que será postergada devido ao tempo e prioridade é o “P
 
 ![](https://github.com/LucasAguiarr/elas-expo/blob/main/src/assets/images/diagrama_uso.png)
 
-## 8. DIAGRAMA DE CLASSE
+## 8. DIAGRAMA DE ENTIDADE E RELACIONAMENTO
 
 Essa seção apresenta o diagrama de classes relacionado ao cenário da aplicação, descrevendo a estrutura estática do sistema.
 
