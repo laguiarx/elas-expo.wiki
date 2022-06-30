@@ -4,12 +4,8 @@
 
 **Equipe**:
 
-Lucas Aguiar, Lucas Borges, Keliven Demarchi e Patricia Rodrigues
+Keliven Demarchi, Lucas Aguiar, Lucas Borges e Patricia Rodrigues
 
-**Disciplina: Análise de Sistemas II**
-
-Professor: Edinilson da Silva Vida
-2022 – Faculdade Cesusc
 
 ## 1. INTRODUÇÃO
 
