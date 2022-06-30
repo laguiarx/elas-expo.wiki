@@ -4,7 +4,7 @@
 
 **Equipe**:
 
-Lucas Aguiar, Lucas Borges, Matheus Taurino e Patrícia Rodrigues
+Lucas Aguiar, Lucas Borges, Keliven Demarchi e Patricia Rodrigues
 
 **Disciplina: Análise de Sistemas II**
 
