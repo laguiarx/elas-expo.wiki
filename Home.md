@@ -86,7 +86,7 @@ https://www.figma.com/file/2u8viKkqxSZaaJTj0XdkxG/Apresenta%C3%A7%C3%A3o-PMI---J
   |               | Criação do Canvas              | Painel do Canvas                                                                                                       | 15/09/2020              | 23/08/2020               |
   |               | Levantamento de Requisitos     | Doc. Especificação de requisitos                                                                                       | 24/10/2020              | 25/10/2020               |
   |               | Desenvolvimento da EAP         | Fluxograma da EAP                                                                                                      | 10/10/2020              | 29/10/2020               |
-  |               | Desenvolvimento da MER         | Fluxograma da MER                                                                                                      | 25/10/2020              | 25/10/2020               |
+  |               | Desenvolvimento da MER         | MER                                                                                                      | 25/10/2020              | 25/10/2020               |
   | 1.2           | Modelagem da identidade Visual | Mapa da empatia, Personas, Protótipo de baixa fidelidade (wireframe), Guia de estilo UI e protótipo de alta fidelidade | 25/10/2020              | 25/10/2020               |
   |               | Codificação Mobile - etapa 1   | Versão Alfa: Tela de login, tela principal (com a funcionalidade central).                                             | 01/03/2021              | 31/03/2021               |
   |               | Codificação Mobile - etapa 2   | Versão Alfa: cadastro das vítimas, menu de telas.                                                                      | 01/04/2021              | 30/04/2021               |
@@ -128,37 +128,33 @@ https://www.figma.com/file/2u8viKkqxSZaaJTj0XdkxG/Apresenta%C3%A7%C3%A3o-PMI---J
 
 | [RF01] O sistema deve permitir o cadastro da vítima com os campos: nome, nome social, CPF, sexo, endereço, telefone, e-mail, confirmação de e-mail, senha e confirmação de senha; |        |           |     |            |     |           |
 | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ------ | --------- | --- | ---------- | --- | --------- |
-| Prioridade:                                                                                                                                                                       |        | Essencial |     | Importante |     | Desejável |
+| Prioridade:                                                                                                                                                                       |        | **Essencial** |     | Importante |     | Desejável |
 | Ator(es):                                                                                                                                                                         | Vítima |           |     |            |     |           |
 
 | [RF02] O sistema deve exibir os termos e condições de uso para aceite ou não da vítima; |        |           |     |            |     |           |
 | --------------------------------------------------------------------------------------- | ------ | --------- | --- | ---------- | --- | --------- |
-| Prioridade:                                                                             |        | Essencial |     | Importante |     | Desejável |
+| Prioridade:                                                                             |        | **Essencial** |     | Importante |     | Desejável |
 | Ator(es):                                                                               | Vítima |           |     |            |     |           |
 
-| [RF03] O sistema deve enviar uma mensagem de texto para confirmação de cadastro; |        |           |     |            |     |           |
-| -------------------------------------------------------------------------------- | ------ | --------- | --- | ---------- | --- | --------- |
-| Prioridade:                                                                      |        | Essencial |     | Importante |     | Desejável |
-| Ator(es):                                                                        | Vítima |           |     |            |     |           |
 
-| [RF04] O sistema deve permitir o envio da notificação da vítima em perigo à polícia; |        |           |     |            |     |           |
+| [RF03] O sistema deve permitir o envio da notificação da vítima em perigo à polícia; |        |           |     |            |     |           |
 | ------------------------------------------------------------------------------------ | ------ | --------- | --- | ---------- | --- | --------- |
-| Prioridade:                                                                          |        | Essencial |     | Importante |     | Desejável |
+| Prioridade:                                                                          |        | **Essencial** |     | Importante |     | Desejável |
 | Ator(es):                                                                            | Vítima |           |     |            |     |           |
 
-| [RF05] O sistema deve permitir a notificação da vítima em perigo à polícia; |         |           |     |            |     |           |
+| [RF04] O sistema deve permitir a notificação da vítima em perigo à polícia; |         |           |     |            |     |           |
 | --------------------------------------------------------------------------- | ------- | --------- | --- | ---------- | --- | --------- |
-| Prioridade:                                                                 |         | Essencial |     | Importante |     | Desejável |
+| Prioridade:                                                                 |         | **Essencial** |     | Importante |     | Desejável |
 | Ator(es):                                                                   | Polícia |           |     |            |     |           |
 
-| [RF06] O sistema deve permitir a identificação da localização da vítima; |         |           |     |            |     |           |
+| [RF05] O sistema deve permitir a identificação da localização da vítima; |         |           |     |            |     |           |
 | ------------------------------------------------------------------------ | ------- | --------- | --- | ---------- | --- | --------- |
-| Prioridade:                                                              |         | Essencial |     | Importante |     | Desejável |
+| Prioridade:                                                              |         | **Essencial** |     | Importante |     | Desejável |
 | Ator(es):                                                                | Polícia |           |     |            |     |           |
 
-| [RF07] O sistema deve permitir que a polícia acesso os dados de cadastro das vítimas; |         |           |     |            |     |           |
+| [RF06] O sistema deve permitir que a polícia acesso os dados de cadastro das vítimas; |         |           |     |            |     |           |
 | ------------------------------------------------------------------------------------- | ------- | --------- | --- | ---------- | --- | --------- |
-| Prioridade:                                                                           |         | Essencial |     | Importante |     | Desejável |
+| Prioridade:                                                                           |         | **Essencial** |     | Importante |     | Desejável |
 | Ator(es):                                                                             | Polícia |           |     |            |     |           |
 
 ### 6.3 REQUISITOS NÃO FUNCIONAIS
@@ -167,28 +163,28 @@ https://www.figma.com/file/2u8viKkqxSZaaJTj0XdkxG/Apresenta%C3%A7%C3%A3o-PMI---J
 
 | [RNF01] O sistema só funciona com o uso de internet; |     |           |     |            |     |           |
 | ---------------------------------------------------- | --- | --------- | --- | ---------- | --- | --------- |
-| Prioridade:                                          |     | Essencial |     | Importante |     | Desejável |
-| Casos de uso associados:                             |     |           |     |            |     |           |
+| Prioridade:                                          |     | **Essencial** |     | Importante |     | Desejável |
+| Requisitos associados:                             |     |           |     |            |     |           |
 
 | [RNF02] O sistema deve possuir um tutorial guiado para a vítima durante a inicialização do aplicativo; |     |           |     |            |     |           |
 | ------------------------------------------------------------------------------------------------------ | --- | --------- | --- | ---------- | --- | --------- |
-| Prioridade:                                                                                            |     | Essencial |     | Importante |     | Desejável |
-| Casos de uso associados:                                                                               |     |           |     |            |     |           |
+| Prioridade:                                                                                            |     | Essencial |     | **Importante** |     | Desejável |
+| Requisitos associados:                                                                               |     |           |     |            |     |           |
 
 | [RNF03] O sistema deve enviar uma mensagem de texto para confirmação de cadastro; |                                                                                  |           |     |            |     |           |
 | --------------------------------------------------------------------------------- | -------------------------------------------------------------------------------- | --------- | --- | ---------- | --- | --------- |
-| Prioridade:                                                                       |                                                                                  | Essencial |     | Importante |     | Desejável |
-| Casos de uso associados:                                                          | RF04 - O sistema deve enviar uma mensagem de texto para confirmação de cadastro; |           |     |            |     |           |
+| Prioridade:                                                                       |                                                                                  | **Essencial** |     | Importante |     | Desejável |
+| Requisitos associados:                                                          | RF04 - O sistema deve enviar uma mensagem de texto para confirmação de cadastro; |           |     |            |     |           |
 
-| [RNF04] O sistema deve permitir o acesso da localização da vítima; |                                                                          |           |     |            |     |           |
+| [RNF04] O sistema deve utilizar recursos de georeferenciamento pelo Google Maps ou Bing, para ter acesso à localização da vítima; |                                                                          |           |     |            |     |           |
 | ------------------------------------------------------------------ | ------------------------------------------------------------------------ | --------- | --- | ---------- | --- | --------- |
-| Prioridade:                                                        |                                                                          | Essencial |     | Importante |     | Desejável |
-| Casos de uso associados:                                           | RF07 - O sistema deve permitir a identificação da localização da vítima; |           |     |            |     |           |
+| Prioridade:                                                        |                                                                          | **Essencial** |     | Importante |     | Desejável |
+| Requisitos associados:                                           | RF07 - O sistema deve permitir a identificação da localização da vítima; |           |     |            |     |           |
 
 | [RNF05] O sistema deve possuir uma API; |                                                                                       |           |     |            |     |           |
 | --------------------------------------- | ------------------------------------------------------------------------------------- | --------- | --- | ---------- | --- | --------- |
-| Prioridade:                             |                                                                                       | Essencial |     | Importante |     | Desejável |
-| Casos de uso associados:                | RF08 - O sistema deve permitir que a polícia acesso os dados de cadastro das vítimas; |           |     |            |     |           |
+| Prioridade:                             |                                                                                       | **Essencial** |     | Importante |     | Desejável |
+| Requisitos associados:                | RF08 - O sistema deve permitir que a polícia acesso os dados de cadastro das vítimas; |           |     |            |     |           |
 
 ### 6.4 REGRAS DE NEGÓCIO
 
@@ -196,28 +192,28 @@ https://www.figma.com/file/2u8viKkqxSZaaJTj0XdkxG/Apresenta%C3%A7%C3%A3o-PMI---J
 
 | [RN01] A vítima deve se cadastrar previamente no APP; |     |           |     |            |     |           |
 | ----------------------------------------------------- | --- | --------- | --- | ---------- | --- | --------- |
-| Prioridade:                                           |     | Essencial |     | Importante |     | Desejável |
-| Casos de uso associados:                              |     |           |     |            |     |           |
+| Prioridade:                                           |     | **Essencial** |     | Importante |     | Desejável |
+| Requisitos associados:                              |     |           |     |            |     |           |
 
 | [RN02] O sistema deve enviar um código de validação para a vítima através de mensagem de texto; |                                                                                                                                                                    |           |     |            |     |           |
 | ----------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------ | --------- | --- | ---------- | --- | --------- |
-| Prioridade:                                                                                     |                                                                                                                                                                    | Essencial |     | Importante |     | Desejável |
-| Casos de uso associados:                                                                        | RF04 - O sistema deve enviar uma mensagem de texto para confirmação de cadastro; RNF03 - O sistema deve enviar uma mensagem de texto para confirmação de cadastro; |           |     |            |     |           |
+| Prioridade:                                                                                     |                                                                                                                                                                    | **Essencial** |     | Importante |     | Desejável |
+| Requisitos associados:                                                                        | RF04 - O sistema deve enviar uma mensagem de texto para confirmação de cadastro; RNF03 - O sistema deve enviar uma mensagem de texto para confirmação de cadastro; |           |     |            |     |           |
 
 | [RN03] sistema só completará o cadastro se o campo do código de validação for o mesmo código enviado à vítima através de mensagem de texto; |                                                                                                                                                                    |           |     |            |     |           |
 | ------------------------------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------ | --------- | --- | ---------- | --- | --------- |
-| Prioridade:                                                                                                                                 |                                                                                                                                                                    | Essencial |     | Importante |     | Desejável |
-| Casos de uso associados:                                                                                                                    | RF04 - O sistema deve enviar uma mensagem de texto para confirmação de cadastro; RNF03 - O sistema deve enviar uma mensagem de texto para confirmação de cadastro; |           |     |            |     |           |
+| Prioridade:                                                                                                                                 |                                                                                                                                                                    | **Essencial** |     | Importante |     | Desejável |
+| Requisitos associados:                                                                                                                    | RF04 - O sistema deve enviar uma mensagem de texto para confirmação de cadastro; RNF03 - O sistema deve enviar uma mensagem de texto para confirmação de cadastro; |           |     |            |     |           |
 
 | [RN04] O sistema só será liberado caso a vítima aceite os Termos e condições de uso; |                                                                                         |           |     |            |     |           |
 | ------------------------------------------------------------------------------------ | --------------------------------------------------------------------------------------- | --------- | --- | ---------- | --- | --------- |
-| Prioridade:                                                                          |                                                                                         | Essencial |     | Importante |     | Desejável |
-| Casos de uso associados:                                                             | [RF03] O sistema deve exibir os termos e condições de uso para aceite ou não da vítima; |           |     |            |     |           |
+| Prioridade:                                                                          |                                                                                         | **Essencial** |     | Importante |     | Desejável |
+| Requisitos associados:                                                             | [RF03] O sistema deve exibir os termos e condições de uso para aceite ou não da vítima; |           |     |            |     |           |
 
 | [RN05] O sistema deve permitir acesso dos dados da vítima através da API para a polícia; |                                                                                       |           |     |            |     |           |
 | ---------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------- | --------- | --- | ---------- | --- | --------- |
-| Prioridade:                                                                              |                                                                                       | Essencial |     | Importante |     | Desejável |
-| Casos de uso associados:                                                                 | [RF08] O sistema deve permitir que a polícia acesso os dados de cadastro das vítimas; |           |     |            |     |           |
+| Prioridade:                                                                              |                                                                                       | **Essencial** |     | Importante |     | Desejável |
+| Requisitos associados:                                                                 | [RF08] O sistema deve permitir que a polícia acesso os dados de cadastro das vítimas; |           |     |            |     |           |
 
 ### 6.5 MENSSAGEM DO SISTEMA
 
@@ -245,9 +241,15 @@ Outra funcionalidade que será postergada devido ao tempo e prioridade é o “P
 
 ## 8. DIAGRAMA DE ENTIDADE E RELACIONAMENTO
 
-Essa seção apresenta o diagrama de classes relacionado ao cenário da aplicação, descrevendo a estrutura estática do sistema.
+Essa seção apresenta o diagrama de entidade e relacionamento relacionado ao cenário da aplicação, descrevendo a estrutura estática do sistema.
 
 ![](https://github.com/LucasAguiarr/elas-expo/blob/main/src/assets/images/diagrama_classe.png)
+
+## 9. DIAGRAMA DE CLASSE
+
+Essa seção apresenta o diagrama de classe relacionado ao cenário da aplicação, descrevendo a estrutura estática do sistema.
+
+/*![](https://github.com/LucasAguiarr/elas-expo/blob/main/src/assets/images/diagrama_classe.png)*/
 
 ## REFERÊNCIAS
 
