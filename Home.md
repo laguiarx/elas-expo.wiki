@@ -249,7 +249,8 @@ Essa seção apresenta o diagrama de entidade e relacionamento relacionado ao ce
 
 Essa seção apresenta o diagrama de classe relacionado ao cenário da aplicação, descrevendo a estrutura estática do sistema.
 
-/*![](https://github.com/LucasAguiarr/elas-expo/blob/main/src/assets/images/diagrama_classe.png)*/
+![Diagrams-ELAS- Keliven_LucasA_LucasB_Patricia-Diagrama de Classe drawio](https://user-images.githubusercontent.com/42820869/176896698-17b3e79a-528a-4e23-bafc-0b1224de84b8.png)
+
 
 ## REFERÊNCIAS
 
